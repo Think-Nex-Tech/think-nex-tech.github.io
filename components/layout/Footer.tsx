@@ -38,9 +38,7 @@ export default function Footer() {
 
         <div className="footer-links">
           <span>CONNECT</span>
-          <a href="mailto:info@thinknextech.com">Contact us ↗</a>
-          <a href="mailto:info@thinknextech.com">info@thinknextech.com</a>
-        </div>
+          <a href="mailto:info@thinknextech.com">Contact us ↗</a>        </div>
       </div>
 
       <div className="container footer-bottom">
