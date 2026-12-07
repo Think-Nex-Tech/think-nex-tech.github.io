@@ -122,12 +122,12 @@ export default function Home() {
             </p>
 
              <div className="contact-actions">
-               <a href="mailto:hello@thinknex.com" className="button button-primary">
+               <a href="mailto:info@thinknextech.com" className="button button-primary">
                 Get in touch <span aria-hidden="true">↗</span>
                </a>
 
                <span className="contact-note">
-                 Email address is a placeholder until confirmed.
+                 info@thinknextech.com
                </span>
              </div>
           </div>

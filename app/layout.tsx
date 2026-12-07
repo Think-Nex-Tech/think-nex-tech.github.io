@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://thinknex.com"),
+  metadataBase: new URL("https://thinknextech.com"),
   title: {
     default: "ThinkNex | Ideas Deserve Intelligent Execution",
     template: "%s | ThinkNex",
