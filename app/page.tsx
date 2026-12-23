@@ -3,10 +3,30 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero";
 import Services from "@/components/sections/Services";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
+// Structured data that tells search engines who runs this site.
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "ThinkNex",
+  url: "https://thinknextech.com/",
+  logo: "https://thinknextech.com/images/thinknex-symbol.png",
+  email: "info@thinknextech.com",
+};
 
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
+      />
+
       <Navbar />
 
       <main>
